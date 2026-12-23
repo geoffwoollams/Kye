@@ -2,7 +2,7 @@
 <component type="desktop-application">
 	<id>com.playkye.Kye</id>
 	<metadata_license>CC0-1.0</metadata_license>
-	<project_license>MIT</project_license>
+	<project_license>GPL-3.0-only</project_license>
 	<developer_name>Geoff Woollams</developer_name>
 	<content_rating type="oars-1.1">
 		<content_attribute id="violence-cartoon">none</content_attribute>

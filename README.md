@@ -51,6 +51,10 @@ The game sends a few anonymous events (launch, level started and similar, with a
 
 The source code is released under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE). In short, you are free to use, change and share it, and anything you distribute that is based on it must stay open source under the same licence.
 
+One term is added under section 7(b) of the GPL 3: the attribution **"Based on Kye by Geoff Woollams,
+https://github.com/geoffwoollams/Kye"** must be kept in every copy, modified version and work based on it. [NOTICE](NOTICE)
+says where.
+
 Copyright (C) 2026 Geoff Woollams.
 
 The GPL covers the code only. It does **not** cover:
