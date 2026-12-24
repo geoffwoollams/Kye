@@ -24,6 +24,7 @@ Used by these TextMesh Pro font assets:
 These are used by the game but are listed in `.gitignore`. See "Missing third-party assets" in [`README.md`](README.md).
 
 - **Layer Lab "GUI Pro - Simple Casual"** (Unity Asset Store), used under the Unity Asset Store EULA. UI sprites in `Assets/UI/Sprites/`. Asset guide: https://tinyurl.com/LayerLabAssetGuide
+- **Unibody 8 Pro font** (`Assets/Fonts/Unibody8Pro*`) by Underware, which needs a licence from them.
 - **TextMesh Pro resources** (`Assets/TextMesh Pro.old/`), from Unity's TextMesh Pro package, including example fonts.
 - **Sound effects and music** (`Assets/Sounds/*.mp3`), ignored because their licences are unconfirmed.
 

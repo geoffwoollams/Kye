@@ -21,8 +21,6 @@ Thanks also to the Kye community, who have made and shared levels for decades. T
 - **Scene:** everything (menus, game, level picker, editor, help, settings) lives in `Assets/Scenes/Game.unity`.
 - **Command line:** `./build.sh [linux windows mac android web source]` builds and packages each platform (default: all). Output goes to `Export/<version>/`. The Unity editor must not have the project open. See the header of `build.sh` for details, and `Stuff/` for the packaging tools (Windows launcher and installer, AppImage, PortMaster).
 
-Architecture notes (the grid, tick order, level format and so on) are in [`CLAUDE.md`](CLAUDE.md). They were written for AI coding assistants but are useful to people too.
-
 ## Missing third-party assets
 
 Some assets used by the game can't be redistributed, so they are **not in this repository** (they are listed in `.gitignore`). A fresh clone will not build or look right until they are replaced. I'm working towards replacing them with assets I can publish. (The sounds are ignored because I can't confirm I may publish them.)
@@ -32,6 +30,7 @@ Some assets used by the game can't be redistributed, so they are **not in this r
 | `Assets/UI/Sprites/` | UI sprites from Layer Lab's *GUI Pro – Simple Casual* (Unity Asset Store). Buttons, panels and backgrounds used by the menus. | Licence (Asset Store EULA) doesn't allow publishing them. Buy the pack, or draw replacements and re-assign them on the UI in `Game.unity` and the prefabs. Without them the UI shows missing sprites. |
 | `Assets/TextMesh Pro.old/` | The old TextMesh Pro resources: `TMP Settings`, the TMP shaders, and the fonts and materials the UI text and the Quicksand font assets are built on (Liberation Sans, Bangers, Roboto and others). | Use *Window → TextMeshPro → Import TMP Essential Resources* (and the examples, if you want them). The scene and prefabs refer to the old assets by GUID, so some font and material references will need re-assigning. |
 | `Assets/Sounds/*.mp3` | The 8 sound effects and music: `music`, `diamond`, `levelcomplete`, `boom`, `playerdeath`, `pop`, `blackhole`, `trackerkill`. | I'm not able to publish them. Drop in your own clips with the same names (or assign other clips on the `AudioManager` in `Game.unity`). Without them the game runs silently. |
+| `Assets/Fonts/Unibody8Pro*` | The Unibody 8 Pro font by Underware, and the two TextMesh Pro font assets made from it. | It needs a licence from [Underware](https://www.underware.nl). Get the font, or choose another one for the text in `Game.unity` and `LevelItem.prefab`. |
 
 `Assets/Layer Lab/` and `Assets/_Recovery/` are also ignored. They are not needed.
 
